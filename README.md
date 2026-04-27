@@ -40,4 +40,4 @@ Frontend Developer | React & TypeScript | Future Full-Stack Developer
 
 ## 📫 Contact Me
 
-* LinkedIn: (buraya profil linkini qoy)
+* LinkedIn: https://www.linkedin.com/in/elnur-jalilovi-47652b1b0/
