@@ -1,16 +1,43 @@
-## Hi there 👋
+# Hi, I'm Elnur 👋
 
-<!--
-**cleancodecraftgeo/cleancodecraftgeo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend Developer | React & TypeScript | Future Full-Stack Developer
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+* 💻 I build modern web applications using React and TypeScript
+* 🎯 Currently focusing on Laravel & backend development
+* 🧠 Interested in computer architecture and low-level programming (Assembly)
+* ⚡ Exploring different technologies including Vue, Java, and Spring Boot
+* 🔍 I love learning things deeply and understanding how they work under the hood
+
+---
+
+## 🛠 Tech Stack
+
+* Frontend: React, TypeScript, JavaScript, Tailwind CSS, Bootstrap, Vue 3
+* Backend: PHP, Laravel (learning), Java, Spring Boot
+* Tools: Git, GitHub, Firebase
+
+---
+
+## 📌 Featured Projects
+
+### 🌦 Weather App
+
+* React + TypeScript + Redux Toolkit
+* Real-time weather API integration
+* Responsive UI
+
+### 🎬 YouTube Clone
+
+* React + API
+* Video listing and UI
+* Responsive design
+
+---
+
+## 📫 Contact Me
+
+* LinkedIn: (buraya profil linkini qoy)
